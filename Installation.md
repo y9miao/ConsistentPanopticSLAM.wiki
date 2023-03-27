@@ -8,11 +8,14 @@ The following instructions is for main branch in Ubuntu 20.04. The branchs for o
 - [CMake](https://cmake.org/install/) 3.8 or later
 
 ## Install mapping backends
-
+Install some dependencies
 ```
 sudo apt update
 sudo apt install python3-dev python3-pip python3-wstool protobuf-compiler dh-autoreconf python3-catkin-tools python3-osrf-pycommon
+pip install empy catkin_pkg pyyaml
 ```
+
+
 Get the codes:
 ```
 git clone https://github.com/y9miao/volumetric-semantically-consistent-3D-panoptic-mapping.git
