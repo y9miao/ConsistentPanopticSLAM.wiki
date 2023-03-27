@@ -10,6 +10,32 @@ The following instructions is for main branch in Ubuntu 20.04. The branchs for o
 ## Install dependencies
 ```
 sudo apt update
-sudo apt install python-dev python-pip python-wstool protobuf-compiler dh-autoreconf
+sudo apt install python3-dev python3-pip python3-wstool protobuf-compiler dh-autoreconf python3-catkin-tools python3-osrf-pycommon
 ```
+
+## Install this framework
+Get the codes:
+```
+git clone https://github.com/y9miao/volumetric-semantically-consistent-3D-panoptic-mapping.git
+```
+Initialize catkin workspace and get dependencies:
+```
+export ROS_VERSION=noetic
+cd volumetric-semantically-consistent-3D-panoptic-mapping/mapping_ros_ws
+catkin init
+catkin config --extend /opt/ros/$ROS_VERSION --merge-devel
+catkin config --cmake-args -DCMAKE_CXX_STANDARD=14 -DCMAKE_BUILD_TYPE=Release
+wstool init src
+
+cd src
+wstool merge -t . consistent_panoptic_mapping/consistent_panoptic_mapping.rosinstall
+wstool update
+```
+Compile the mapping backends:
+```
+cd volumetric-semantically-consistent-3D-panoptic-mapping/mapping_ros_ws/src
+catkin build gsm_py
+
+```
+
 
