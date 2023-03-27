@@ -9,7 +9,7 @@ The main difference against **Voxblox++** is:
 </ol>
 
 <p align="center">
-  <img src="https://github.com/y9miao/volumetric-semantically-consistent-3D-panoptic-mapping/images/pipeline.png" width=700>
+  <img src="https://github.com/y9miao/volumetric-semantically-consistent-3D-panoptic-mapping/blob/main/images/pipeline.png" width=700>
 </p>
 
 # Installation
