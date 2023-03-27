@@ -1,4 +1,4 @@
-# Volumetric Semantically Consistent 3D Panoptic Mapping
+# Introduction
 **"Volumetric Semantically Consistent 3D Panoptic Mapping"** is a pipeline for incrementally building volumetric object-centric maps during online scanning with a localized RGB-D camera. The code framework is based on [**Voxblox++**](https://github.com/ethz-asl/voxblox-plusplus).
 The main difference against **Voxblox++** is: 
 <ol>
@@ -7,3 +7,7 @@ The main difference against **Voxblox++** is:
   <li>A new graph optimization-based semantic labeling and instance refinement algorithm, as illustrated in Section III-C & Section III-D in the paper.</li>
   <li>The proposed framework achieves state-of-the-art 2D-to-3D instance segmentation accuracy, as illustrated in Section IV in the paper.</li>
 </ol>
+
+# Installation
+
+# Usage
