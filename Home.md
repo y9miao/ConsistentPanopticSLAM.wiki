@@ -13,7 +13,7 @@ The main difference against **Voxblox++** is:
 </p>
 
 # Installation
-https://github.com/y9miao/volumetric-semantically-consistent-3D-panoptic-mapping/wiki/Installation
+The instructions for installing the framework are [here](https://github.com/y9miao/volumetric-semantically-consistent-3D-panoptic-mapping/wiki/Installation).
 
 # Usage
 For basic usage and replicate of results in the paper, instructions are provided:
