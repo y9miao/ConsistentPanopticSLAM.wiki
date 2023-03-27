@@ -8,8 +8,8 @@ The following instructions is for main branch in Ubuntu 20.04. The branchs for o
 - [CMake](https://cmake.org/install/) 3.8 or later
 
 ## Install dependencies
-'''
+```
 sudo apt update
 sudo apt install python-dev python-pip python-wstool protobuf-compiler dh-autoreconf
-'''
+```
 
