@@ -8,6 +8,14 @@ The main difference against **Voxblox++** is:
   <li>The proposed framework achieves state-of-the-art 2D-to-3D instance segmentation accuracy, as illustrated in Section IV in the paper.</li>
 </ol>
 
+<p align="center">
+  <img src="./images/pipeline.png" width=700>
+</p>
+
 # Installation
+https://github.com/y9miao/volumetric-semantically-consistent-3D-panoptic-mapping/wiki/Installation
 
 # Usage
+For basic usage and replicate of results in the paper, instructions are provided:
+- [Datasets](https://github.com/y9miao/volumetric-semantically-consistent-3D-panoptic-mapping/wiki/Datasets)
+- [Basic Usage](https://github.com/y9miao/volumetric-semantically-consistent-3D-panoptic-mapping/wiki/Basic-Usage)
