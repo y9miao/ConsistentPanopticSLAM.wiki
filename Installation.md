@@ -18,7 +18,7 @@ pip install empy catkin_pkg pyyaml
 
 Get the codes:
 ```
-git clone  --recurse-submodules https://github.com/y9miao/volumetric-semantically-consistent-3D-panoptic-mapping.git
+git clone --recurse-submodules https://github.com/y9miao/volumetric-semantically-consistent-3D-panoptic-mapping.git
 ```
 Initialize catkin workspace and get dependencies of catkin packages:
 ```
