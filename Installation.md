@@ -50,7 +50,6 @@ pip install pip --upgrade
 # other dependencies
 cd volumetric-semantically-consistent-3D-panoptic-mapping/scripts/semantics/rp_server
 pip install -r requirements.txt
-pip install 
 
 # detectron2
 pip install torch torchvision opencv-python
