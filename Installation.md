@@ -56,10 +56,10 @@ pip install
 pip install torch torchvision opencv-python
 python -m pip install detectron2 -f \
   https://dl.fbaipublicfiles.com/detectron2/wheels/cu113/torch1.10/index.html
-Note that you may need to adjust the version of [torch, torchvision](https://pytorch.org/), [detectron2](https://detectron2.readthedocs.io/en/latest/tutorials/install.html) and [opencv](https://pypi.org/project/opencv-python/) based on your environment.
 
 # install detectron2 server
 make dev
 ```
+Note that you may need to adjust the version of [torch, torchvision](https://pytorch.org/), [detectron2](https://detectron2.readthedocs.io/en/latest/tutorials/install.html) and [opencv](https://pypi.org/project/opencv-python/) based on your environment.
 
 
