@@ -42,7 +42,7 @@ catkin build consistent_gsm
 ## Install panoptic segmentation server 
 The code for panoptic segmentation server is taken from [Interactive-Scene-Reconstruction](https://github.com/hmz-15/Interactive-Scene-Reconstruction/tree/main/mapping/rp_server).
 ```
-# conda environment
+# conda environment for panoptic segmentation server
 conda create --name robot-scene-recon python=3.7 -y
 conda activate robot-scene-recon
 pip install pip --upgrade
