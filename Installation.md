@@ -49,7 +49,7 @@ pip install pip --upgrade
 # detectron2
 pip install torch torchvision
 python -m pip install detectron2 -f \
-  https://dl.fbaipublicfiles.com/detectron2/wheels/cu102/torch1.10/index.html
+  https://dl.fbaipublicfiles.com/detectron2/wheels/cu113/torch1.10/index.html
 # other dependencies
 cd volumetric-semantically-consistent-3D-panoptic-mapping/scripts/semantics/rp_server
 pip install -r requirements.txt
