@@ -43,6 +43,8 @@ catkin build consistent_gsm
 The code for panoptic segmentation server is taken from [Interactive-Scene-Reconstruction](https://github.com/hmz-15/Interactive-Scene-Reconstruction/tree/main/mapping/rp_server).
 ```
 # conda environment for panoptic segmentation server
+conda update -n base -c defaults conda
+conda update libgcc
 conda create --name robot-scene-recon python=3.7 -y
 conda activate robot-scene-recon
 pip install pip --upgrade
@@ -52,7 +54,7 @@ cd volumetric-semantically-consistent-3D-panoptic-mapping/scripts/semantics/rp_s
 pip install -r requirements.txt
 
 # detectron2
-pip install torch torchvision opencv-python
+pip install torch torchvision opencv-python==4.2.*
 python -m pip install detectron2 -f \
   https://dl.fbaipublicfiles.com/detectron2/wheels/cu113/torch1.10/index.html
 
