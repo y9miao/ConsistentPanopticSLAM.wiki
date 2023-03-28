@@ -46,13 +46,18 @@ The code for panoptic segmentation server is taken from [Interactive-Scene-Recon
 conda create --name robot-scene-recon python=3.7 -y
 conda activate robot-scene-recon
 pip install pip --upgrade
-# detectron2
-pip install torch torchvision
-python -m pip install detectron2 -f \
-  https://dl.fbaipublicfiles.com/detectron2/wheels/cu113/torch1.10/index.html
+
 # other dependencies
 cd volumetric-semantically-consistent-3D-panoptic-mapping/scripts/semantics/rp_server
 pip install -r requirements.txt
+pip install 
+
+# detectron2
+pip install torch torchvision opencv-python
+python -m pip install detectron2 -f \
+  https://dl.fbaipublicfiles.com/detectron2/wheels/cu113/torch1.10/index.html
+Note that you may need to adjust the version of [torch, torchvision](https://pytorch.org/), [detectron2](https://detectron2.readthedocs.io/en/latest/tutorials/install.html) and [opencv](https://pypi.org/project/opencv-python/) based on your environment.
+
 # install detectron2 server
 make dev
 ```
