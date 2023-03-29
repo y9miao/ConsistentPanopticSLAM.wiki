@@ -1,5 +1,7 @@
 Sample sequences can be downloaded [here](https://github.com/y9miao/volumetric-semantically-consistent-3D-panoptic-mapping/wiki/Datasets).
 ## SceneNN Sequence 206
+<img src="https://github.com/y9miao/volumetric-semantically-consistent-3D-panoptic-mapping/blob/main/images/sequence206_semantics.png" width=700>
+
 Firstly launch the panoptic segmentation server:
 ```
 conda activate robot-scene-recon
