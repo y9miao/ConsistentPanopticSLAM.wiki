@@ -1,4 +1,3 @@
-# Mapping
 Sample sequences can be downloaded [here](https://github.com/y9miao/volumetric-semantically-consistent-3D-panoptic-mapping/wiki/Datasets).
 ## SceneNN Sequence 206
 Firstly launch the panoptic segmentation server:
@@ -14,5 +13,11 @@ source volumetric-semantically-consistent-3D-panoptic-mapping/mapping_ros_ws/dev
 cd volumetric-semantically-consistent-3D-panoptic-mapping
 bash scripts/consistent_panoptic_mapping.sh  206 parent-path-to-sequence-206 path-to-result-folder path-to-intermediate-results num-available-thread log-to-output 1
 ```
+Note in path-to-result-folder/, meshes with color encoded in instnace, semantic and super-point labels are generated; in path-to-result-folder/log/, "gms_py_test.INFO" contains information of mapping process, "gms_py_test.ERROR" contains information of instnaces and super-points; "LabelInitialGuess.txt" contains initial guess regarding to supe-points' semantic and instanc labels; "ConfidenceMap.txt" contains information of edges in super-point graph.
 
-# Evaluation
+Evaluation
+```
+```
+
+Apply semantic regularization and instance segmentation refinement
+
