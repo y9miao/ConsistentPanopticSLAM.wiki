@@ -11,13 +11,22 @@ Then launch the mapping script. Note that for each frame, the panoptic-geometric
 ```
 source volumetric-semantically-consistent-3D-panoptic-mapping/mapping_ros_ws/devel/setup.bash
 cd volumetric-semantically-consistent-3D-panoptic-mapping
-bash scripts/consistent_panoptic_mapping.sh  206 parent-path-to-sequence-206 path-to-result-folder path-to-intermediate-results num-available-thread log-to-output 1
+bash scripts/consistent_panoptic_mapping.sh  206 parent-path-to-sequence-206 path-to-initial-result-folder path-to-intermediate-results num-available-thread log-to-output 1
 ```
-Note in path-to-result-folder/, meshes with color encoded in instnace, semantic and super-point labels are generated; in path-to-result-folder/log/, "gms_py_test.INFO" contains information of mapping process, "gms_py_test.ERROR" contains information of instnaces and super-points; "LabelInitialGuess.txt" contains initial guess regarding to supe-points' semantic and instanc labels; "ConfidenceMap.txt" contains information of edges in super-point graph.
+Note in path-to-initial-result-folder/, meshes with color encoded in instnace, semantic and super-point labels are generated; in path-to-initial-result-folder/log/, "gms_py_test.INFO" contains information of mapping process, "gms_py_test.ERROR" contains information of instnaces and super-points; "LabelInitialGuess.txt" contains initial guess regarding to supe-points' semantic and instanc labels; "ConfidenceMap.txt" contains information of edges in super-point graph.
 
-Evaluation
+Evaluation on result of initial guess.
 ```
+bash scripts/evaluation/GeoSemEvalShellPano.sh 206 path-to-initial-result-folder path-to-sequence-206 1 CoCoPano 
 ```
 
-Apply semantic regularization and instance segmentation refinement
+Apply semantic regularization and instance segmentation refinement in a post-processing manner.
+```
+bash scripts/post_refinement.sh 206 path-to-refined-result-folder path-to-initial-result-folder
+```
+Evaluate the refined results.
+```
+bash scripts/evaluation/GeoSemEvalShellSegGraph.sh 206 path-to-refined-result-folder path-to-sequence-206 1 CoCoPano path-to-initial-result-folder
+```
+After evaluation code is run, the numbers of metrics(mAP, true positive instance, panoptic quality and chamfer distance) will be generated in path-to-initial-result-folder and path-to-refined-result-folder.
 
