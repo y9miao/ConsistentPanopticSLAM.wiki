@@ -12,7 +12,7 @@ Install some dependencies
 ```
 sudo apt update
 sudo apt install python3-dev python3-pip python3-wstool protobuf-compiler dh-autoreconf python3-catkin-tools python3-osrf-pycommon
-pip install empy catkin_pkg pyyaml
+pip install catkin_pkg pyyaml empy==3.3.4 
 ```
 
 
