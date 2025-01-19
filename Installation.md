@@ -61,6 +61,8 @@ python -m pip install detectron2 -f \
 # install detectron2 server
 make dev
 ```
+Also please install [Mask2Former](https://github.com/facebookresearch/Mask2Former/blob/main/INSTALL.md) in the robot-scene-recon environment. 
+
 Note that you may need to adjust the version of [torch, torchvision](https://pytorch.org/), [detectron2](https://detectron2.readthedocs.io/en/latest/tutorials/install.html) and [opencv](https://pypi.org/project/opencv-python/) based on your environment.
 
 
