@@ -40,29 +40,25 @@ catkin build consistent_gsm
 ```
 
 ## Install panoptic segmentation server 
-The code for panoptic segmentation server is taken from [Interactive-Scene-Reconstruction](https://github.com/hmz-15/Interactive-Scene-Reconstruction/tree/main/mapping/rp_server).
+Firstly, please create another conda env (e.g. mask2former) for the pano seg server and install [Mask2Former](https://github.com/facebookresearch/Mask2Former/blob/main/INSTALL.md) in the mask2former environment.   And please add the Mask2Former Path to the env variable (sorry for the ugly solution):
+```
+export MASK2FORMER_PATH=$path_to_the_Mask2Former_folder
+```
+Secondly, install the panoptic segmentation server and client which is taken from [Interactive-Scene-Reconstruction](https://github.com/hmz-15/Interactive-Scene-Reconstruction/tree/main/mapping/rp_server):
 ```
 # conda environment for panoptic segmentation server
-conda update -n base -c defaults conda
-conda update libgcc
-conda create --name robot-scene-recon python=3.7 -y
-conda activate robot-scene-recon
+conda activate mask2former
 pip install pip --upgrade
 
 # other dependencies
 cd volumetric-semantically-consistent-3D-panoptic-mapping/scripts/semantics/rp_server
 pip install -r requirements.txt
 
-# detectron2
-pip install torch torchvision opencv-python==4.2.*
-python -m pip install detectron2 -f \
-  https://dl.fbaipublicfiles.com/detectron2/wheels/cu113/torch1.10/index.html
-
 # install detectron2 server
 make dev
 ```
-Also please install [Mask2Former](https://github.com/facebookresearch/Mask2Former/blob/main/INSTALL.md) in the robot-scene-recon environment. 
 
-Note that you may need to adjust the version of [torch, torchvision](https://pytorch.org/), [detectron2](https://detectron2.readthedocs.io/en/latest/tutorials/install.html) and [opencv](https://pypi.org/project/opencv-python/) based on your environment.
+Note that you may need to adjust the version of [torch, torchvision](https://pytorch.org/), [detectron2](https://detectron2.readthedocs.io/en/latest/tutorials/install.html) and [opencv](https://pypi.org/project/opencv-python/) based on your environment.   
+Thirdly, download the [mask2former model](https://drive.google.com/file/d/1vHszTmSo7HGZFHJHF7QAhazOI9NcuRdv/view) which is finetuned on Scannet Dataset in the NYU40 category space. And put this model in the dir "volumetric-semantically-consistent-3D-panoptic-mapping/scripts/semantics/rp_server/checkpoints"
 
 
