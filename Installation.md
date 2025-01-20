@@ -36,7 +36,7 @@ wstool update
 Compile the mapping backends:
 ```
 cd volumetric-semantically-consistent-3D-panoptic-mapping/mapping_ros_ws/src
-catkin build consistent_gsm
+catkin build consistent_gsm depth_segmentation_py
 ```
 
 ## Install panoptic segmentation server 
